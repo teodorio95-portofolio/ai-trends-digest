@@ -20,8 +20,7 @@ on:
         type: boolean
         default: false
 
-permissions:
-  contents: write
+permissions: {}
 
 concurrency:
   group: digest
@@ -31,14 +30,20 @@ jobs:
   digest:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    environment: prod # Configure deployment access for the main branch only.
+    permissions:
+      contents: write # Publish the digest and source snapshots to the digests branch.
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - name: Check out the digests branch
-        uses: actions/checkout@v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           ref: digests
           path: out
+          persist-credentials: false
 
       - name: Pick date
         id: date
@@ -116,6 +121,7 @@ jobs:
         working-directory: out
         env:
           TODAY: ${{ steps.date.outputs.today }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -123,7 +129,9 @@ jobs:
           # absent when the Artificial Analysis step was skipped or failed
           if [ -f data/aa-models.json ]; then git add data/aa-models.json; fi
           git commit -m "digest: $TODAY"
-          git push origin HEAD:digests
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 | tr -d '\n')
+          GIT_AUTH_HEADER="AUTHORIZATION: basic $auth" \
+            git --config-env=http.https://github.com/.extraheader=GIT_AUTH_HEADER push origin HEAD:digests
 
       - name: Build email body
         if: steps.date.outputs.send == 'true'
@@ -136,7 +144,7 @@ jobs:
 
       - name: Email digest
         if: steps.date.outputs.send == 'true'
-        uses: dawidd6/action-send-mail@v22
+        uses: dawidd6/action-send-mail@67ce3558d613188179559c61d3565140cf389968 # v22
         with:
           server_address: smtp.gmail.com
           server_port: 465
