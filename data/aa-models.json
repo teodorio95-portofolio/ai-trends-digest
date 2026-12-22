@@ -1,27 +1,27 @@
 {
- "fetched_at": "2026-12-21T05:00:48.678224+00:00",
+ "fetched_at": "2026-12-22T05:00:47.556885+00:00",
  "index_version": 5.1,
  "ranks": {
   "top": [
+   "Claude Opus 5.6",
    "Claude Fable 5.2",
    "GPT-6.3 Astra",
-   "Gemini 4 Neon",
-   "Claude Opus 5.5",
-   "Gemini 4 Carbon"
+   "Claude Sonnet 5.6",
+   "Gemini 4 Neon"
   ],
   "value": [
    "Gemini Helium",
-   "Gemini 4 Hydrogen",
+   "Claude Sonnet 5.6",
    "GPT-6.2 Sol",
-   "Claude Sonnet 5.5",
-   "Gemini 4 Neon"
+   "Gemini 4 Neon",
+   "Claude Opus 5.6"
   ],
   "fast": [
    "Gemini Helium",
-   "Gemini 4 Hydrogen",
-   "Claude Sonnet 5.5",
+   "Claude Sonnet 5.6",
    "Gemini 4 Neon",
-   "Claude Opus 5.5"
+   "Claude Opus 5.6",
+   "Claude Fable 5.2"
   ]
  },
  "models": {
@@ -34,29 +34,29 @@
    "price": 16.0,
    "in": 8.0,
    "out": 40.0,
-   "tps": 56.0
+   "tps": 54.0
   },
-  "2d6fe409-b577-4a78-9a14-1945c8bb47ce": {
-   "name": "Gemini Helium (High)",
-   "family": "Gemini Helium",
-   "creator": "Google",
-   "slug": "gemini-helium-high",
-   "index": 50.0,
-   "price": 3.0,
-   "in": 1.5,
-   "out": 7.5,
-   "tps": 250.0
-  },
-  "2f3c4dc9-a450-4303-8697-0237257cf08f": {
-   "name": "Claude Opus 5.5 (Max, Default Fallback)",
-   "family": "Claude Opus 5.5",
+  "33fa44c1-6be4-4eb6-9543-bca3a6f6a132": {
+   "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
+   "family": "Claude Sonnet 5.6",
    "creator": "Anthropic",
-   "slug": "claude-opus-5-5",
-   "index": 55.0,
+   "slug": "claude-sonnet-5-6",
+   "index": 59.0,
+   "price": 4.0,
+   "in": 2.0,
+   "out": 10.0,
+   "tps": 168.0
+  },
+  "54a371c8-20a4-4ea9-a615-61d0cc549c63": {
+   "name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
+   "family": "Claude Opus 5.6",
+   "creator": "Anthropic",
+   "slug": "claude-opus-5-6-xhigh",
+   "index": 62.0,
    "price": 8.0,
    "in": 4.0,
    "out": 20.0,
-   "tps": 119.0
+   "tps": 130.0
   },
   "593f2d23-247b-41c9-a679-cebd225f0a9a": {
    "name": "Claude Fable 5.2 (Max, Default Fallback)",
@@ -67,7 +67,18 @@
    "price": 16.0,
    "in": 8.0,
    "out": 40.0,
-   "tps": 110.0
+   "tps": 108.0
+  },
+  "76942526-cc96-46b0-bc27-29561c53ed70": {
+   "name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+   "family": "Claude Fable 5.2",
+   "creator": "Anthropic",
+   "slug": "claude-fable-5-2-xhigh",
+   "index": 59.0,
+   "price": 16.0,
+   "in": 8.0,
+   "out": 40.0,
+   "tps": 109.0
   },
   "7c667f2d-0149-4eb1-864c-7e66c166ad88": {
    "name": "Gemini 4 Neon (Xhigh)",
@@ -80,17 +91,6 @@
    "out": 15.0,
    "tps": 131.0
   },
-  "909ed0ba-bcc5-4f38-8162-08a4e187a772": {
-   "name": "Gemini 4 Carbon (High)",
-   "family": "Gemini 4 Carbon",
-   "creator": "Google",
-   "slug": "gemini-4-carbon",
-   "index": 55.0,
-   "price": 8.0,
-   "in": 4.0,
-   "out": 20.0,
-   "tps": 93.0
-  },
   "a1a84b18-e8c9-48fb-8e04-6003bd9f6ff4": {
    "name": "GPT-6.2 Sol (Max)",
    "family": "GPT-6.2 Sol",
@@ -100,29 +100,18 @@
    "price": 4.0,
    "in": 2.0,
    "out": 10.0,
-   "tps": 69.0
+   "tps": 67.0
   },
-  "b171d979-5ec1-45de-b8b9-db1ee65e77ec": {
-   "name": "Claude Sonnet 5.5 (Max, Default Fallback)",
-   "family": "Claude Sonnet 5.5",
+  "a2357475-4e83-47bf-91a7-bf69f9c24c90": {
+   "name": "Claude Opus 5.6 (Max, Default Fallback)",
+   "family": "Claude Opus 5.6",
    "creator": "Anthropic",
-   "slug": "claude-sonnet-5-5",
-   "index": 52.0,
-   "price": 4.0,
-   "in": 2.0,
-   "out": 10.0,
-   "tps": 153.0
-  },
-  "dad0e3b1-e3e7-477a-99f9-c14457a91114": {
-   "name": "Gemini 4 Hydrogen (Xhigh)",
-   "family": "Gemini 4 Hydrogen",
-   "creator": "Google",
-   "slug": "gemini-4-hydrogen",
-   "index": 50.0,
-   "price": 3.0,
-   "in": 1.5,
-   "out": 7.5,
-   "tps": 213.0
+   "slug": "claude-opus-5-6",
+   "index": 65.0,
+   "price": 8.0,
+   "in": 4.0,
+   "out": 20.0,
+   "tps": 128.0
   },
   "ea1d8234-bcd1-4106-98dd-e0cc5570011d": {
    "name": "Gemini Helium (Xhigh)",
@@ -133,7 +122,7 @@
    "price": 3.0,
    "in": 1.5,
    "out": 7.5,
-   "tps": 244.0
+   "tps": 241.0
   }
  }
 }
