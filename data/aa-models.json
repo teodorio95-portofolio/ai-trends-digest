@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-26T05:00:52.358493+00:00",
+ "fetched_at": "2026-12-27T05:00:50.705053+00:00",
  "index_version": 5.1,
  "ranks": {
   "top": [
@@ -34,7 +34,7 @@
    "price": 16.0,
    "in": 8.0,
    "out": 40.0,
-   "tps": 48.0
+   "tps": 51.0
   },
   "33fa44c1-6be4-4eb6-9543-bca3a6f6a132": {
    "name": "Claude Sonnet 5.6 (Max, Default Fallback)",
@@ -45,7 +45,7 @@
    "price": 4.0,
    "in": 2.0,
    "out": 10.0,
-   "tps": 171.0
+   "tps": 170.0
   },
   "593f2d23-247b-41c9-a679-cebd225f0a9a": {
    "name": "Claude Fable 5.2 (Max, Default Fallback)",
@@ -56,7 +56,7 @@
    "price": 16.0,
    "in": 8.0,
    "out": 40.0,
-   "tps": 109.0
+   "tps": 108.0
   },
   "7c667f2d-0149-4eb1-864c-7e66c166ad88": {
    "name": "Gemini 4 Neon (Xhigh)",
@@ -67,7 +67,7 @@
    "price": 6.0,
    "in": 3.0,
    "out": 15.0,
-   "tps": 129.0
+   "tps": 126.0
   },
   "a1a84b18-e8c9-48fb-8e04-6003bd9f6ff4": {
    "name": "GPT-6.2 Sol (Max)",
@@ -78,7 +78,7 @@
    "price": 4.0,
    "in": 2.0,
    "out": 10.0,
-   "tps": 70.0
+   "tps": 75.0
   },
   "a2357475-4e83-47bf-91a7-bf69f9c24c90": {
    "name": "Claude Opus 5.6 (Max, Default Fallback)",
@@ -89,7 +89,7 @@
    "price": 8.0,
    "in": 4.0,
    "out": 20.0,
-   "tps": 126.0
+   "tps": 122.0
   },
   "ea1d8234-bcd1-4106-98dd-e0cc5570011d": {
    "name": "Gemini Helium (Xhigh)",
@@ -100,7 +100,7 @@
    "price": 3.0,
    "in": 1.5,
    "out": 7.5,
-   "tps": 224.0
+   "tps": 221.0
   }
  }
 }
